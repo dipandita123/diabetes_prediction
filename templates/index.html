@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Diabetes Prediction</title>
+
+	<style>
+		*{
+			margin: 0;
+			padding: 0;
+			box-sizing: border-box;
+		}
+
+		body{
+			font-family: 'Poppins', sans-serif;
+			background: #0f172a;
+			display: flex;
+			justify-content: center;
+			align-items: center;
+			min-height: 100vh;
+			padding: 20px;
+		}
+
+		.form-container{
+			width: 420px;
+			background: rgba(255,255,255,0.1);
+			backdrop-filter: blur(10px);
+			padding: 30px;
+			border-radius: 20px;
+			border: 1px solid rgba(255,255,255,0.2);
+			box-shadow: 0px 8px 25px rgba(0,0,0,0.4);
+		}
+
+		h1{
+			text-align: center;
+			color: white;
+			margin-bottom: 25px;
+			font-size: 32px;
+		}
+
+		p{
+			color: #e2e8f0;
+			margin-bottom: 6px;
+			font-size: 15px;
+			font-weight: 500;
+		}
+
+		input[type="number"]{
+			width: 100%;
+			padding: 12px;
+			margin-bottom: 18px;
+			border: none;
+			border-radius: 10px;
+			background: rgba(255,255,255,0.15);
+			color: white;
+			font-size: 14px;
+			outline: none;
+			transition: 0.3s;
+		}
+
+		input[type="number"]::placeholder{
+			color: #cbd5e1;
+		}
+
+		input[type="number"]:focus{
+			background: rgba(255,255,255,0.25);
+			transform: scale(1.02);
+			box-shadow: 0px 0px 10px rgba(59,130,246,0.7);
+		}
+
+		input[type="submit"]{
+			width: 100%;
+			padding: 14px;
+			border: none;
+			border-radius: 12px;
+			background: linear-gradient(to right, #06b6d4, #3b82f6);
+			color: white;
+			font-size: 16px;
+			font-weight: bold;
+			cursor: pointer;
+			transition: 0.3s;
+		}
+
+		input[type="submit"]:hover{
+			transform: translateY(-2px);
+			box-shadow: 0px 6px 15px rgba(59,130,246,0.5);
+		}
+	</style>
+
+</head>
+
+<body>
+
+<div class="form-container">
+
+	<h1>Diabetes Prediction</h1>
+
+	<form action="/process" method="post">
+
+		<p>Pregnancies</p>
+		<p><input type="number" name="Pregnancies" placeholder="Enter Pregnancies:" required></p>
+		
+		<p>Glucose</p>
+		<p><input type="number" step="any" name="Glucose" placeholder="Enter Glucose :" required></p>
+
+		<p>BloodPressure</p>
+		<p><input type="number" step="any" name="BloodPressure" placeholder="Enter BloodPressure:" required></p>
+
+		<p>SkinThickness</p>
+		<p><input type="number" step="any" name="SkinThickness" placeholder="Enter SkinThickness :" required></p>
+
+		<p>Insulin</p>
+		<p><input type="number" step="any" name="Insulin" placeholder="Enter Insulin :" required></p>
+
+		<p>BMI</p>
+		<p><input type="number" step="any" name="BMI" placeholder="Enter BMI:" required></p>
+
+		<p>DiabetesPedigreeFunction</p>
+		<p><input type="number" step="any" name="DiabetesPedigreeFunction" placeholder="Enter DiabetesPedigreeFunction:" required></p>
+
+		<p>Age</p>
+		<p><input type="number" name="Age" placeholder="Enter Age:" required></p>
+
+		<p><input type="submit" value="Prediction"></p>
+
+	</form>
+
+</div>
+
+</body>
+</html>
